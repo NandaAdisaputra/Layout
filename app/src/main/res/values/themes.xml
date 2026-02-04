@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sample" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Sample" parent="Base.Theme.Sample" />
+    <style name="RoundedImageView">
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="EditTextRegister">
+        <item name="android:padding">12dp</item>
+        <item name="layout_constraintStart_toStartOf">parent</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_height">match_parent</item>
+    </style>
+</resources>

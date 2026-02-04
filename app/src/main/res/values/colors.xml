@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_hint">#757575</color>
+    <color name="blue">#5454ff</color>
+    <color name="red">#FF0000</color>
+    <color name="blueindigo">#5948BC</color>
+    <color name="indigo">#5e3b78</color>
+    <color name="gradient_start">#3F51B5</color>
+    <color name="gradient_end">#2196F3</color>
+    <color name="decorator_overlay">#1A3F51B5</color>
+    <color name="decorator_start">#1A3F51B5</color>
+    <color name="color_transparent">#00FFFFFF</color>
+    <color name="color_text_secondary">#666666</color>
+</resources>
